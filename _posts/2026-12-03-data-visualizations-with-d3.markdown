@@ -6,11 +6,11 @@ categories: d3 dataviz
 
 ---
 
-Hi! I'm restarting this blog after a long pause, with a new focus: data visualization on the Web.
+Hi! I'm restarting this blog after a long pause. I'll use it to write about the projects I work on, most of which end up in my [GitHub repositories](https://github.com/helderdarocha): data visualization on the Web, IoT and electronics, and other programming experiments. Whenever possible, a post will link to working code you can try, read or download.
 
-Most of what I've written about this subject is in my book [*Learn D3.js, Second Edition*](https://www.packtpub.com/en-us/product/learn-d3js-9781837639151), published by Packt in 2026. It is a hands-on guide to D3.js v7 and modern JavaScript, from the basics of selections, scales and SVG shapes to charts, hierarchies, networks and maps. All the code from the book is on GitHub at [PacktPublishing/Learn-D3.js-Second-Edition](https://github.com/PacktPublishing/Learn-D3.js-Second-Edition).
+I'll start with data visualization. Most of what I've written about it is in my book [*Learn D3.js, Second Edition*](https://www.packtpub.com/en-us/product/learn-d3js-9781837639151), published by Packt in 2026. It is a hands-on guide to D3.js v7 and modern JavaScript, from the basics of selections, scales and SVG shapes to charts, hierarchies, networks and maps. All the code from the book is on GitHub at [PacktPublishing/Learn-D3.js-Second-Edition](https://github.com/PacktPublishing/Learn-D3.js-Second-Edition).
 
-A book page is not the best place to see an interactive chart, though, so I'll use this space to publish live visualizations: some based on examples from the book, some new, and some just experiments. Each post will link to a working page and to its source code.
+A book page is not the best place to see an interactive chart, though, so this is also where I'll publish live visualizations: some based on examples from the book, some new, and some just experiments.
 
 ## First example: global temperatures
 
