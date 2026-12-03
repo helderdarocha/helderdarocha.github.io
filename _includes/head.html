@@ -13,6 +13,20 @@
     {% endif %}
   </title>
 
+  <!-- Link previews (LinkedIn, Facebook, X, etc.) -->
+  {% assign og_title = page.title | default: site.title %}
+  {% assign og_desc = page.description | default: site.description %}
+  <meta name="description" content="{{ og_desc | escape }}">
+  <meta property="og:site_name" content="{{ site.title }}">
+  <meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
+  <meta property="og:title" content="{{ og_title | escape }}">
+  <meta property="og:description" content="{{ og_desc | escape }}">
+  <meta property="og:url" content="{{ site.url }}{{ page.url }}">
+  {% if page.image %}
+  <meta property="og:image" content="{{ site.url }}{{ page.image }}">
+  <meta name="twitter:card" content="summary_large_image">
+  {% endif %}
+
   <!-- CSS -->
   <link rel="stylesheet" href="/bower_components/normalize-css/normalize.css">
   <link rel="stylesheet" href="/public/css/app.css">

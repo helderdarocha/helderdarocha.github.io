@@ -3,6 +3,8 @@ layout: post
 title:  "Data visualizations with D3.js"
 date:   2026-12-03 18:30:00 -0300
 categories: d3 dataviz
+description: "Restarting my blog with projects on data visualization, IoT, electronics and programming. First up: an interactive D3.js dashboard of global temperatures, 1940–2026."
+image: /public/images/2026-12/temperature-dashboard.png
 
 ---
 
